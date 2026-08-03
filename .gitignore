@@ -1,0 +1,15 @@
+# Local design references and verification artifacts
+research/
+test-results/
+
+# Intermediate chroma-key sources; only final transparent PNG files are published
+assets/hero/*-key.png
+
+# Downloaded product photos that are not used by the current catalog
+assets/products/73700.jpg
+assets/products/74012.jpg
+assets/products/75808.jpg
+
+# Operating-system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2ea">
+  <meta name="description" content="Sweetbags — чемоданы для ручной клади и большого багажа. Шоу-рум у метро Петроградская, доставка по Санкт-Петербургу и России.">
+  <title>Sweetbags — чемоданы для любых маршрутов</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sweetbags — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M10 11V8.8C10 6.7 11.7 5 13.8 5h4.4C20.3 5 22 6.7 22 8.8V11M7 11h18v16H7z"/><path d="M10 16h12M11 27v2M21 27v2"/></svg>
+        </span>
+        <span class="brand-copy"><strong>SWEETBAGS</strong><small>магазин чемоданов</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#sizes">Как выбрать</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#about">О магазине</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+79313244084">
+          <span>8 (931) 324-40-84</span>
+          <small>Вт–сб, 11:00–20:00</small>
+        </a>
+        <button class="cart-button" type="button" aria-label="Открыть корзину">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16l-1 13H5L4 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>
+          <span class="cart-count" aria-live="polite">0</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <h1>Чемоданы для путешествий — от ручной клади до большого багажа</h1>
+          <p class="hero-lead">Выберите подходящий размер для короткой поездки, отпуска или семейного путешествия. Все модели можно посмотреть в шоу-руме у Петроградской или заказать с доставкой.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#catalog">Выбрать чемодан</a>
+            <button class="text-button callback-open" type="button">Помочь с выбором <span aria-hidden="true">→</span></button>
+          </div>
+          <ul class="hero-facts" aria-label="Преимущества">
+            <li><strong>180 дней</strong><span>гарантия на чемоданы</span></li>
+            <li><strong>С 2013 года</strong><span>выбираем и тестируем модели</span></li>
+            <li><strong>1 минута</strong><span>от метро Петроградская</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Чемоданы Sweetbags разных размеров">
+          <div class="hero-note hero-note-top"><span>S</span> Ручная кладь</div>
+          <img class="hero-case hero-case-back" src="assets/hero/case-textile.png" alt="Текстильный чемодан Impreza">
+          <img class="hero-case hero-case-main" src="assets/hero/case-mint.png" alt="Мятный чемодан Impreza">
+          <img class="hero-case hero-case-front" src="assets/hero/case-rose.png" alt="Большой чемодан цвета чайной розы">
+          <div class="hero-price"><small>Модели в каталоге</small><strong>от 3 290 ₽</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-section section" aria-labelledby="category-title">
+      <div class="container">
+        <div class="section-heading heading-row reveal">
+          <h2 id="category-title">Выберите чемодан по размеру</h2>
+          <p>Три понятных формата — от короткой поездки до отпуска всей семьёй.</p>
+        </div>
+
+        <div class="category-grid">
+          <button class="category-card category-small reveal" type="button" data-filter-target="small">
+            <span class="category-copy">
+              <span class="category-size">S · XS</span>
+              <strong>Ручная кладь</strong>
+              <span>Для коротких поездок и перелётов без багажа</span>
+              <em>Смотреть модели →</em>
+            </span>
+            <img src="assets/products/77035.jpg" alt="" loading="lazy">
+          </button>
+          <button class="category-card category-medium reveal" type="button" data-filter-target="medium">
+            <span class="category-copy">
+              <span class="category-size">M</span>
+              <strong>Средние</strong>
+              <span>Универсальный размер для путешествия вдвоём</span>
+              <em>Смотреть модели →</em>
+            </span>
+            <img src="assets/products/75866.jpg" alt="" loading="lazy">
+          </button>
+          <button class="category-card category-large reveal" type="button" data-filter-target="large">
+            <span class="category-copy">
+              <span class="category-size">L · XL</span>
+              <strong>Большие</strong>
+              <span>Для долгого отпуска и семейного багажа</span>
+              <em>Смотреть модели →</em>
+            </span>
+            <img src="assets/products/75716.jpg" alt="" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section section" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-heading catalog-heading reveal">
+          <div>
+            <h2 id="catalog-title">Каталог чемоданов</h2>
+            <p>Все модели, представленные на сайте. Ищите по названию, цвету или бренду и уточняйте выбор фильтрами.</p>
+          </div>
+          <span class="catalog-total" id="catalog-total">12 моделей</span>
+        </div>
+
+        <div class="catalog-controls reveal">
+          <label class="catalog-search" for="catalog-search">
+            <span>Поиск по каталогу</span>
+            <span class="catalog-search-field">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+              <input id="catalog-search" type="search" placeholder="Название, бренд или цвет" autocomplete="off">
+              <button class="catalog-search-clear" type="button" aria-label="Очистить поиск" hidden>×</button>
+            </span>
+          </label>
+
+          <div class="catalog-filters">
+            <div class="filter-group">
+              <span>Размер</span>
+            <div class="filter-tabs" role="group" aria-label="Фильтр по размеру">
+              <button class="filter-tab is-active" type="button" data-filter="all">Все</button>
+              <button class="filter-tab" type="button" data-filter="small">S · XS</button>
+              <button class="filter-tab" type="button" data-filter="medium">M</button>
+              <button class="filter-tab" type="button" data-filter="large">L · XL</button>
+            </div>
+            </div>
+            <label class="filter-select"><span>Материал</span>
+              <select id="material-filter">
+                <option value="all">Все материалы</option>
+                <option value="полипропилен">Полипропилен</option>
+                <option value="abs-пластик">ABS-пластик</option>
+                <option value="текстиль">Текстиль</option>
+              </select>
+            </label>
+            <div class="price-range-filter">
+              <span>Цена</span>
+              <div class="price-range-box">
+                <div class="price-range-values">
+                  <output id="price-min-output" for="price-min">от 3 290 ₽</output>
+                  <output id="price-max-output" for="price-max">до 5 490 ₽</output>
+                </div>
+                <div class="price-range-sliders">
+                  <input id="price-min" type="range" min="3290" max="5490" value="3290" step="100" aria-label="Минимальная цена">
+                  <input id="price-max" type="range" min="3290" max="5490" value="5490" step="100" aria-label="Максимальная цена">
+                </div>
+              </div>
+            </div>
+            <label class="filter-select"><span>Сортировка</span>
+              <select id="catalog-sort">
+                <option value="popular">По популярности</option>
+                <option value="price-asc">Сначала дешевле</option>
+                <option value="price-desc">Сначала дороже</option>
+              </select>
+            </label>
+            <button class="filter-reset" id="filter-reset" type="button">Сбросить</button>
+          </div>
+        </div>
+
+        <div class="search-status" id="search-status" aria-live="polite"></div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="catalog-footer reveal">
+          <p>Не нашли нужный цвет или размер? Уточним наличие и предложим ближайший вариант из этих моделей.</p>
+          <button class="button button-outline callback-open" type="button">Уточнить наличие</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="size-section section" id="sizes" aria-labelledby="size-title">
+      <div class="container size-layout">
+        <div class="size-intro reveal">
+          <h2 id="size-title">Какой размер подойдёт вам</h2>
+          <p>Ориентируйтесь на длительность поездки и требования перевозчика. Габариты ручной клади лучше сверить на сайте вашей авиакомпании перед покупкой.</p>
+          <button class="text-button callback-open" type="button">Подобрать размер с консультантом <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="size-cards">
+          <article class="size-card reveal">
+            <span class="size-letter">S</span>
+            <div><h3>Маленький</h3><p>Ручная кладь, деловая поездка, короткий перелёт.</p></div>
+            <img src="assets/products/75858.jpg" alt="Маленький зелёный чемодан" loading="lazy">
+          </article>
+          <article class="size-card reveal">
+            <span class="size-letter">M</span>
+            <div><h3>Средний</h3><p>Самый универсальный вариант для одного или двух человек.</p></div>
+            <img src="assets/products/74113.jpg" alt="Средний зелёный чемодан" loading="lazy">
+          </article>
+          <article class="size-card reveal">
+            <span class="size-letter">L</span>
+            <div><h3>Большой</h3><p>Большой отпуск, зимние вещи или общий семейный багаж.</p></div>
+            <img src="assets/products/77017.jpg" alt="Большой голубой чемодан" loading="lazy">
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits-section section" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="benefit-lead reveal">
+          <h2 id="benefits-title">Спокойная поездка начинается с надёжного багажа</h2>
+          <p>В каталоге — пластиковые и текстильные модели, которые удобно катить, закрывать и узнавать на багажной ленте.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card reveal">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 14h16v13H8zM12 14v-3a4 4 0 0 1 8 0v3M11 18h10"/></svg>
+            <h3>Ударопрочный корпус</h3>
+            <p>Модели из ABS-пластика и полипропилена для поездок с багажом.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9"/><path d="M16 4v5M16 23v5M4 16h5M23 16h5M10 10l3 3M22 10l-3 3M10 22l3-3M22 22l-3-3"/></svg>
+            <h3>Колёса 360°</h3>
+            <p>Четыре поворотных колеса помогают легко маневрировать в аэропорту.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="11" width="14" height="15" rx="2"/><path d="M12 11V8a4 4 0 0 1 8 0v3M16 17v4"/></svg>
+            <h3>Кодовый замок</h3>
+            <p>Встроенный замок фиксирует бегунки молнии без навесных ключей.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 7 8v7c0 6 3.5 10.5 9 13 5.5-2.5 9-7 9-13V8l-9-4Z"/><path d="m12 16 3 3 6-7"/></svg>
+            <h3>Гарантия 180 дней</h3>
+            <p>Гарантия магазина распространяется на производственные дефекты чемоданов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery-section section" id="delivery" aria-labelledby="delivery-title">
+      <div class="container delivery-grid">
+        <div class="delivery-card delivery-main reveal">
+          <h2 id="delivery-title">Доставим удобным способом</h2>
+          <p>По Санкт-Петербургу — курьером, по России — СДЭК или Почтой России. Заказ можно оплатить при получении там, где это предусмотрено условиями доставки.</p>
+          <div class="delivery-price">
+            <span><strong>800 ₽</strong><small>по СПб на следующий день</small></span>
+            <span><strong>1 200 ₽</strong><small>срочно в день заказа</small></span>
+          </div>
+          <button class="button button-light callback-open" type="button">Рассчитать доставку</button>
+        </div>
+        <article class="delivery-card reveal">
+          <div class="delivery-visual delivery-visual-courier">
+            <img src="assets/hero/case-textile.png" alt="Чемодан для доставки курьером" loading="lazy">
+            <span class="delivery-icon">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 9h16v14H4zM20 14h4l4 5v4h-8z"/><circle cx="10" cy="24" r="2.5"/><circle cx="24" cy="24" r="2.5"/></svg>
+            </span>
+          </div>
+          <div class="delivery-card-copy"><h3>Курьер по Петербургу</h3><p>Доставка в пределах КАД с интервалом 2–3 часа после подтверждения заказа.</p></div>
+        </article>
+        <article class="delivery-card reveal">
+          <div class="delivery-visual delivery-visual-pickup">
+            <img src="assets/hero/case-mint.png" alt="Чемодан в шоу-руме Sweetbags" loading="lazy">
+            <span class="delivery-icon">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 12 16 6l10 6v12H6z"/><path d="M11 24v-8h10v8M4 27h24"/></svg>
+            </span>
+          </div>
+          <div class="delivery-card-copy"><h3>Самовывоз из шоу-рума</h3><p>Каменноостровский пр., 38/96, 2 этаж, офис 50. Одна минута от метро.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual reveal" aria-hidden="true">
+          <div class="about-window">
+            <img src="assets/hero/case-black.png" alt="">
+            <img src="assets/hero/case-rose.png" alt="">
+          </div>
+          <div class="about-year"><strong>2013</strong><span>год основания магазина</span></div>
+        </div>
+        <div class="about-copy reveal">
+          <h2 id="about-title">Можно приехать, сравнить и выбрать без спешки</h2>
+          <p>Sweetbags — петербургский магазин чемоданов, сумок и дорожных аксессуаров. С 2013 года команда подбирает модели разных производителей и помогает покупателям разобраться в материалах, размерах и комплектации.</p>
+          <ul class="check-list">
+            <li>Пластиковые и текстильные чемоданы</li>
+            <li>Модели для ручной клади и большого багажа</li>
+            <li>Чехлы и дорожные аксессуары</li>
+            <li>Оплата наличными и картой</li>
+          </ul>
+          <a class="button button-dark" href="#contacts">Как нас найти</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="section-heading reveal">
+          <h2 id="faq-title">Вопросы о покупке</h2>
+          <p>Коротко о доставке, возврате и выборе чемодана.</p>
+        </div>
+        <div class="accordion" data-accordion>
+          <div class="accordion-item reveal">
+            <button class="accordion-trigger" type="button" aria-expanded="false"><span>Как выбрать размер для ручной клади?</span><i></i></button>
+            <div class="accordion-panel"><p>Сверьте допустимые габариты и вес на сайте своей авиакомпании: правила отличаются. Если сообщите перевозчика и формат поездки, консультант поможет подобрать подходящие модели.</p></div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-trigger" type="button" aria-expanded="false"><span>Можно ли оплатить заказ при получении?</span><i></i></button>
+            <div class="accordion-panel"><p>В Санкт-Петербурге заказ можно оплатить наличными курьеру. Для отправки в другие города доступны варианты оплаты при получении с предоплатой доставки, а также онлайн-оплата.</p></div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-trigger" type="button" aria-expanded="false"><span>Какая гарантия действует на чемоданы?</span><i></i></button>
+            <div class="accordion-panel"><p>Гарантийный срок на чемоданы — 180 дней. Гарантия распространяется на производственные дефекты и не покрывает повреждения при неправильной эксплуатации или транспортировке перевозчиком.</p></div>
+          </div>
+          <div class="accordion-item reveal">
+            <button class="accordion-trigger" type="button" aria-expanded="false"><span>Можно ли вернуть товар?</span><i></i></button>
+            <div class="accordion-panel"><p>Товар надлежащего качества можно обменять или вернуть при сохранении товарного вида, потребительских свойств, ярлыков и подтверждения покупки. Для интернет-заказов на сайте указан срок 7 дней.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contacts" aria-labelledby="contact-title">
+      <div class="container contact-card reveal">
+        <div class="contact-copy">
+          <h2 id="contact-title">Шоу-рум у Петроградской</h2>
+          <p>Приезжайте примерить чемодан к росту, проверить ручку и колёса, сравнить размеры вживую.</p>
+          <div class="contact-details">
+            <a href="https://yandex.ru/maps/?text=Санкт-Петербург%2C%20Каменноостровский%20пр.%2038%2F96" target="_blank" rel="noopener">
+              <span>Адрес</span><strong>Каменноостровский пр., 38/96<br>2 этаж, офис 50</strong>
+            </a>
+            <a href="tel:+79313244084"><span>Телефон</span><strong>8 (931) 324-40-84</strong></a>
+            <a href="mailto:info@sweetbags.ru"><span>Почта</span><strong>info@sweetbags.ru</strong></a>
+            <div><span>Режим работы</span><strong>Вт–сб, 11:00–20:00<br>Вс–пн — выходные</strong></div>
+          </div>
+          <div class="contact-actions">
+            <button class="button button-accent callback-open" type="button">Заказать звонок</button>
+            <a class="button button-ghost" href="https://vk.com/sweetbags_ru" target="_blank" rel="noopener">Написать ВКонтакте</a>
+          </div>
+        </div>
+        <a class="map-card" href="https://yandex.ru/maps/?text=Санкт-Петербург%2C%20Каменноостровский%20пр.%2038%2F96" target="_blank" rel="noopener" aria-label="Открыть адрес в Яндекс Картах">
+          <div class="map-roads" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="map-pin" aria-hidden="true">
+            <span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M10 11V8.8C10 6.7 11.7 5 13.8 5h4.4C20.3 5 22 6.7 22 8.8V11M7 11h18v16H7z"/><path d="M10 16h12M11 27v2M21 27v2"/></svg></span>
+            <strong>Sweetbags</strong><small>1 минута от метро</small>
+          </div>
+          <span class="map-link">Открыть в картах ↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand brand-footer" href="#top">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M10 11V8.8C10 6.7 11.7 5 13.8 5h4.4C20.3 5 22 6.7 22 8.8V11M7 11h18v16H7z"/><path d="M10 16h12M11 27v2M21 27v2"/></svg></span>
+        <span class="brand-copy"><strong>SWEETBAGS</strong><small>магазин чемоданов</small></span>
+      </a>
+      <div class="footer-nav">
+        <div><strong>Каталог</strong><a href="#catalog" data-footer-filter="small">Ручная кладь</a><a href="#catalog" data-footer-filter="medium">Средние</a><a href="#catalog" data-footer-filter="large">Большие</a></div>
+        <div><strong>Покупателям</strong><a href="#sizes">Как выбрать</a><a href="#delivery">Доставка и оплата</a><a href="#about">О магазине</a></div>
+        <div><strong>Связаться</strong><a href="tel:+79313244084">8 (931) 324-40-84</a><a href="mailto:info@sweetbags.ru">info@sweetbags.ru</a><a href="https://vk.com/sweetbags_ru" target="_blank" rel="noopener">ВКонтакте</a></div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Sweetbags</span>
+      <span>ИП Гераськина А. В. · ИНН 780434253420 · ОГРН 323784700407839</span>
+      <a href="#">Политика конфиденциальности</a>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Быстрые действия">
+    <a href="tel:+79313244084"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h3l1 5-2 2c1.3 2.5 2.8 4 5.5 5.3l2-2 4.5 1.3v3c0 1.7-1.4 3.1-3.1 3C9.8 19.7 4.1 14 3.2 6.1 3 4.4 4.4 3 6 3h1Z"/></svg><span>Позвонить</span></a>
+    <button class="cart-button mobile-cart" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16l-1 13H5L4 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span>Корзина</span><b class="cart-count">0</b></button>
+  </div>
+
+  <div class="drawer-backdrop" data-close-cart></div>
+  <aside class="cart-drawer" aria-hidden="true" aria-label="Корзина">
+    <div class="drawer-head">
+      <div><span>Ваш заказ</span><strong>Корзина</strong></div>
+      <button class="drawer-close" type="button" data-close-cart aria-label="Закрыть корзину">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 15h30l-2 27H11L9 15Z"/><path d="M16 18v-5a8 8 0 0 1 16 0v5"/></svg>
+      <strong>Пока ничего не выбрано</strong>
+      <p>Добавьте понравившийся чемодан из каталога.</p>
+      <button class="button button-dark" type="button" data-close-cart data-scroll-catalog>Перейти в каталог</button>
+    </div>
+    <div class="cart-summary" id="cart-summary">
+      <div><span>Товары</span><strong id="cart-total">0 ₽</strong></div>
+      <p>Стоимость доставки рассчитывается отдельно.</p>
+      <button class="button button-accent order-open" type="button">Оформить заказ</button>
+    </div>
+  </aside>
+
+  <dialog class="product-dialog" id="product-dialog">
+    <button class="dialog-close" type="button" data-dialog-close aria-label="Закрыть">×</button>
+    <div class="product-dialog-content" id="product-dialog-content"></div>
+  </dialog>
+
+  <dialog class="callback-dialog" id="callback-dialog">
+    <button class="dialog-close" type="button" data-dialog-close aria-label="Закрыть">×</button>
+    <div class="form-dialog-content">
+      <h2>Поможем выбрать чемодан</h2>
+      <p>Оставьте номер — консультант уточнит маршрут, размер и удобный способ доставки.</p>
+      <form class="contact-form" id="callback-form" novalidate>
+        <label>Ваше имя<input name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться"></label>
+        <label>Телефон<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required></label>
+        <button class="button button-accent" type="submit">Получить консультацию</button>
+        <small>Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</small>
+      </form>
+      <div class="form-success" aria-live="polite">
+        <span>✓</span><h3>Заявка принята</h3><p>Это демонстрация формы. Для реальной отправки подключите форму к CRM или почте.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite">Товар добавлен в корзину</div>
+</body>
+</html>
